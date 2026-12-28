@@ -1,5 +1,21 @@
 # Changelog
 
+## v0.1.1 — 2026-12-28
+
+Tạo ảnh mới hàng loạt từ ảnh, và quản lý lượt video của từng tài khoản.
+
+**Mới**
+- Ảnh → Ảnh: chọn một thư mục ảnh, nhập một prompt chung, mỗi ảnh gốc cho ra 1 đến 10 ảnh mới.
+- So sánh ảnh gốc với ảnh mới: xem cạnh nhau hoặc kéo thanh giữa.
+- Tự đánh dấu tài khoản đã hết lượt tạo video 7 ngày và không giao video cho tài khoản đó nữa. Tài khoản này vẫn tạo ảnh được. Muốn vẫn thử tạo video thì tích cột "Chạy".
+- Trang Tài khoản có bộ lọc: tạo được video, tạo được ảnh, hết lượt video, cần đặt lại, lỗi...
+- Nút phát cạnh mỗi video đã xong.
+- Nút "Xoá hết hàng chờ" luôn hiện khi còn job chờ.
+
+**Lưu ý**
+- Dấu hết lượt video tự bỏ sau 7 ngày, hoặc sớm hơn nếu tài khoản tạo được video trở lại.
+- Ảnh → Ảnh là tính năng mới, nên thử với một vài ảnh trước khi chạy cả thư mục.
+
 ## v0.1.0 — 2026-12-27
 
 Mu Video có giao diện mới và tạo được video hàng loạt từ ảnh.
